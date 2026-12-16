@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <title>AndyVideoSkill｜把想法，做成镜头 · LoveX 星觉 AI 员工平台</title>
 <meta name="description" content="AI 酋长 Andy 的视频生产库：287 个视频 Skill、100 个动效镜头、691 个生态仓库索引。选一个镜头、换一句文案，一条命令导出成片。">
-<link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+<link rel="icon" href="/assets/logo.png">
 <link rel="canonical" href="https://video.lovexff.vip/">
 <meta property="og:title" content="AndyVideoSkill｜把想法，做成镜头">
 <meta property="og:description" content="287 个视频 Skill · 100 个动效镜头 · 691 个生态仓库索引。">
@@ -251,6 +251,17 @@ footer{border-top:1px solid var(--line-soft);padding:48px 0 40px;color:var(--mut
   .hero h1 .l1,.hero h1 .l2,.hero .sub,.hero-actions{opacity:1;transform:none}
   .ribbon-track{animation:none}
 }
+.brand-logo{border-radius:6px;object-fit:cover}
+.nav-platform{font-size:12px;font-weight:600;color:#fff;background:linear-gradient(135deg,#2997ff,#7a5cff);padding:7px 14px;border-radius:980px;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:filter .2s}
+.nav-platform:hover{filter:brightness(1.12)}
+@media (max-width:560px){.nav-cta{display:none}.nav-in{gap:10px}}
+
+/* ---------- lovex banner ---------- */
+.lxb{padding:clamp(30px,5vh,60px) 0 0}
+.lxb-card{position:relative;border-radius:30px;padding:clamp(32px,5vw,64px);text-align:center;background:radial-gradient(120% 150% at 50% 0%,rgba(41,151,255,.3),transparent 60%),radial-gradient(100% 120% at 100% 100%,rgba(122,92,255,.3),transparent 60%),#0c0c10;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 0 0 1px rgba(255,255,255,.08)}
+.lxb-card h2{margin:0 auto;max-width:760px}
+.lxb-sub{color:var(--sub);font-size:clamp(16px,1.8vw,20px);margin:16px auto 26px;max-width:620px}
+.lxb-card .btn svg,.lxb-card .btn span[aria-hidden]{margin-left:6px}
 </style>
 </head>
 <body>
@@ -258,13 +269,14 @@ footer{border-top:1px solid var(--line-soft);padding:48px 0 40px;color:var(--mut
 <header class="nav" id="nav">
   <div class="nav-in">
     <a class="brand" href="/" aria-label="AndyVideoSkill 首页">
-      <img class="brand-logo" src="/assets/logo.svg" alt="" width="23" height="23">
+      <img class="brand-logo" src="/assets/logo.png" alt="" width="23" height="23">
       <span class="brand-txt"><span class="brand-parent"><span class="bp-full">LoveX 星觉 AI 员工平台 · 公域视频组</span><span class="bp-short">LoveX 星觉 · 公域视频组</span></span><span class="brand-name">AndyVideoSkill</span></span>
     </a>
     <nav class="nav-links" aria-label="主导航">
       <a href="/cases/">案例</a><a href="/library/">Skill 库</a><a href="/motion/">动效库</a>
       <a href="/guide/">教程</a><a href="/prompts/">提示词</a><a href="/tools/">工作台</a><a href="/pricing/">价格</a>
     </nav>
+    <a class="nav-platform" href="https://lovexff.vip/" target="_blank" rel="noopener">星觉 AI 员工平台 <span aria-hidden="true">↗</span></a>
     <a class="nav-cta" href="/contact/">联系 Andy</a>
   </div>
 </header>
@@ -463,6 +475,18 @@ footer{border-top:1px solid var(--line-soft);padding:48px 0 40px;color:var(--mut
     </div>
   </section>
 
+  <!-- lovex platform -->
+  <section class="lxb">
+    <div class="wrap">
+      <div class="lxb-card" data-rv>
+        <p class="kicker">LoveX 星觉 AI 员工平台</p>
+        <h2>这只是公域视频组的<br>一个组件。</h2>
+        <p class="lxb-sub">想打造真正的 AI 原生一人公司、组建自己的 AI 团队？<br>那才是 LoveX 星觉 AI 员工平台 在解决的问题。</p>
+        <a class="btn btn-primary" href="https://lovexff.vip/" target="_blank" rel="noopener">走进 LoveX 星觉 AI 员工平台 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
   <!-- closing -->
   <section class="closing">
     <div class="wrap">
@@ -483,7 +507,7 @@ footer{border-top:1px solid var(--line-soft);padding:48px 0 40px;color:var(--mut
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand" href="/">
-          <img class="brand-logo" src="/assets/logo.svg" alt="" width="23" height="23">
+          <img class="brand-logo" src="/assets/logo.png" alt="" width="23" height="23">
           <span class="brand-txt"><span class="brand-parent"><span class="bp-full">LoveX 星觉 AI 员工平台 · 公域视频组</span><span class="bp-short">LoveX 星觉 · 公域视频组</span></span><span class="brand-name">AndyVideoSkill</span></span>
         </a>
         <p>一个库，装下整条视频生产线。</p>

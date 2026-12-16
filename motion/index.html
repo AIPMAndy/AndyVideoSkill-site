@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b1016">
+<meta name="theme-color" content="#000000">
 <title>动效库｜100 个视频动效镜头 · AndyVideoSkill · LoveX 星觉</title>
 <meta name="description" content="Andy 动效库：100 个代码驱动的视频动效镜头（标题、下三分之一、图表、转场、产品界面、片头、流程图、数字看板、语录、背景），8 套视觉风格，16:9 / 9:16，一条命令导出 MP4。">
 <link rel="canonical" href="https://video.lovexff.vip/motion/">
@@ -35,15 +35,21 @@
   .m-cta p{margin:0;color:#b9c6d8}
   .m-cta .actions{display:flex;gap:12px;flex-wrap:wrap}
 </style>
-<link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+<link rel="icon" href="/assets/logo.png">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
-<header class="topbar">
-  <div class="topbar-inner">
-    <a href="/" class="wordmark"><span class="mark" aria-hidden="true"></span><span class="wm-txt"><small>LoveX 星觉 AI 员工平台 · 公域视频组</small><span>AndyVideoSkill</span></span></a>
-    <nav aria-label="主导航"><a href="/cases/">案例</a><a href="/library/">Skill 库</a><a href="/motion/" aria-current="page">动效库</a><a href="/guide/">教程</a><a href="/prompts/">提示词</a><a href="/tools/">工作台</a><a href="/pricing/">价格</a></nav>
-    <a href="/contact/" class="top-contact">联系 Andy</a>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="/" aria-label="AndyVideoSkill 首页">
+      <img class="brand-logo" src="/assets/logo.png" alt="" width="23" height="23">
+      <span class="brand-txt"><span class="brand-parent"><span class="bp-full">LoveX 星觉 AI 员工平台 · 公域视频组</span><span class="bp-short">LoveX 星觉 · 公域视频组</span></span><span class="brand-name">AndyVideoSkill</span></span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="/cases/">案例</a><a href="/library/">Skill 库</a><a href="/motion/" aria-current="page">动效库</a><a href="/guide/">教程</a><a href="/prompts/">提示词</a><a href="/tools/">工作台</a><a href="/pricing/">价格</a>
+    </nav>
+    <a class="nav-platform" href="https://lovexff.vip/" target="_blank" rel="noopener">星觉 AI 员工平台 <span aria-hidden="true">↗</span></a>
+    <a class="nav-cta" href="/contact/">联系 Andy</a>
   </div>
 </header>
 <main id="main">
@@ -415,17 +421,23 @@
   </div>
 </section>
 </main>
-<footer class="site-footer">
-  <div class="shell footer-inner">
-    <div><a href="/" class="footer-brand">AndyVideoSkill</a>
-      <p class="fine">AI 酋长 Andy 的视频工作台 · LoveX 星觉 AI 员工平台 公域视频组</p>
-      <div class="wechat-line"><span>微信 <strong class="wechat-id">AIPMAndy</strong></span></div>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="/assets/logo.png" alt="" width="23" height="23">
+        <span class="brand-txt"><span class="brand-parent"><span class="bp-full">LoveX 星觉 AI 员工平台 · 公域视频组</span><span class="bp-short">LoveX 星觉 · 公域视频组</span></span><span class="brand-name">AndyVideoSkill</span></span>
+      </a>
+      <nav class="foot-links" aria-label="页脚">
+        <a href="https://x.com/AIPMAndy" target="_blank" rel="noopener">X @AIPMAndy</a>
+        <a href="https://metaver.vip" target="_blank" rel="noopener">个人官网 metaver.vip</a>
+        <a href="https://www.a6no1.cn" target="_blank" rel="noopener">公司官网 a6no1.cn</a>
+        <a href="https://lovexff.vip/" target="_blank" rel="noopener">LoveX AI 员工平台</a>
+        <a href="/sources/">使用许可</a>
+      </nav>
     </div>
-    <nav aria-label="项目与品牌链接">
-      <a href="https://lovexff.vip/">LoveX AI 员工平台</a><a href="https://metaver.vip/">个人官网</a><a href="https://www.a6no1.cn/">公司官网</a>
-      <a href="/pricing/">获取完整版</a>
-      <a href="/contact/">联系 Andy</a>
-    </nav>
+    <div class="legal"><span>© 2026 LoveX 星觉 AI 员工平台 · 公域视频组 · video.lovexff.vip</span><span>让每一条视频，都值得被看见。</span></div>
   </div>
 </footer>
+<script>(function(){var n=document.getElementById('nav');function s(){n&&n.classList.toggle('scrolled',window.scrollY>8)}window.addEventListener('scroll',s,{passive:true});s();})();</script>
 </body></html>
