@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1016">
+<title>上手教程｜Andy Video Skill</title>
+<meta name="description" content="安装 Skill、跑一次导演路由、做首个镜头，再验收真实导出。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://aipmandy.github.io/andy-video-skill-site/guide/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Andy Video Skill">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://aipmandy.github.io/andy-video-skill-site/guide/">
+<meta property="og:title" content="上手教程｜Andy Video Skill">
+<meta property="og:description" content="安装 Skill、跑一次导演路由、做首个镜头，再验收真实导出。">
+<meta property="og:image" content="https://aipmandy.github.io/andy-video-skill-site/assets/share.png">
+<meta property="og:image:width" content="2560">
+<meta property="og:image:height" content="2224">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI 酋长 Andy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy"]},{"@type":"WebSite","@id":"https://aipmandy.github.io/andy-video-skill-site/#website","name":"Andy Video Skill","url":"https://aipmandy.github.io/andy-video-skill-site/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"SoftwareSourceCode","@id":"https://aipmandy.github.io/andy-video-skill-site/#source-code","name":"Andy Video Skill","description":"AI 酋长 Andy 的视频工作台。用真实案例、可复现教程、提示词和 13 个视频 Skill，规划、制作并验收你的第一条视频。","runtimePlatform":"Claude Code","author":{"@id":"https://metaver.vip/#person"}},{"@type":"TechArticle","@id":"https://aipmandy.github.io/andy-video-skill-site/guide/#page","url":"https://aipmandy.github.io/andy-video-skill-site/guide/","name":"上手教程","description":"安装 Skill、跑一次导演路由、做首个镜头，再验收真实导出。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/andy-video-skill-site/#website"},"about":{"@id":"https://aipmandy.github.io/andy-video-skill-site/#source-code"},"headline":"上手教程","author":{"@id":"https://metaver.vip/#person"},"mainEntityOfPage":"https://aipmandy.github.io/andy-video-skill-site/guide/","image":"https://aipmandy.github.io/andy-video-skill-site/assets/share.png"}]}</script>
+<link rel="stylesheet" href="/andy-video-skill-site/assets/site.css">
+<script src="/andy-video-skill-site/assets/site.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/andy-video-skill-site/" class="wordmark"><span class="mark" aria-hidden="true"></span>Andy Video Skill</a>
+    <nav aria-label="主导航"><a href="/andy-video-skill-site/cases/">案例</a><a href="/andy-video-skill-site/guide/" aria-current="page">教程</a><a href="/andy-video-skill-site/prompts/">提示词</a><a href="/andy-video-skill-site/tools/">工具</a></nav>
+    <a href="/andy-video-skill-site/contact/" class="top-contact">联系 Andy</a>
+  </div>
+</header>
+<main id="main">
+<header class="page-intro shell"><h1>上手教程</h1><p class="lede">从一个明确的目标出发。你可以先读源码、运行路由，再按需要装一个渲染环境。</p></header>
+<article class="shell reading">
+  <nav class="jump-links" aria-label="教程目录">
+    <a href="#install">安装</a><a href="#route">路由</a><a href="#preview">首个镜头</a><a href="#qa">导出验收</a>
+  </nav>
+  <section id="install"><h2>安装视频 Skill</h2>
+    <p>先浏览 <a href="/andy-video-skill-site/pricing/">完整版说明</a>，按题材选一个 Skill。用 Claude Code 时，将目录装入个人 Skills 路径，安装后重启 Claude Code。安装文档本身可以独立阅读。</p>
+    <div class="code-block">
+<pre id="install-command" tabindex="0"><code>git clone 
+cd Andy-Video-Skill
+
+# 任选一种安装方式
+mkdir -p ~/.claude/skills
+cp -r 01-programmatic-animation/andy-manim-video ~/.claude/skills/
+# 或安装仓库内全部 Skill
+./scripts/install-all.sh</code></pre>
+<button class="small-button" type="button" hidden data-copy="install-command">复制命令</button></div>
+    <p>Manim、FFmpeg、Node.js、Playwright 等运行环境按所选路径安装。外部 Skill 和模型需另行审阅来源、依赖与许可。</p>
+    <p><a href="/andy-video-skill-site/pricing/">仓库安装说明</a></p>
+  </section>
+  <section id="route"><h2>跑一次视频导演</h2>
+    <p>用自然语言描述目标。plan 输出推荐工作流，doctor 检查工具是否就绪。先看返回的 prerequisites，再决定是否安装运行环境。</p>
+    <div class="code-block">
+<pre id="route-command" tabindex="0"><code>python3 00-orchestration/andy-video-director/director.py \
+  plan --request &quot;用 Manim 做一段注意力机制教学动画&quot;
+
+python3 00-orchestration/andy-video-director/director.py doctor</code></pre>
+<button class="small-button" type="button" hidden data-copy="route-command">复制命令</button></div>
+    <p><a href="/andy-video-skill-site/pricing/">视频导演 Skill 说明</a></p>
+  </section>
+  <section id="preview"><h2>先完成一个镜头</h2>
+    <p>准备自己的授权资产，固定一个观众、一个主题、一个画幅。只做能检验主要表达的首镜，然后按项目工作流完成其余镜头。</p>
+    <div class="jump-links">
+      <a href="/andy-video-skill-site/cases/manim/">Manim 首个低清预览</a>
+      <a href="/andy-video-skill-site/cases/product-launch/">15 秒产品演示分镜</a>
+      <a href="/andy-video-skill-site/guide/recording/">剪一条录屏短片</a>
+    </div>
+  </section>
+  <section id="qa"><h2>导出再验收</h2>
+    <p>把路径与比例换成你的导出文件。需要音轨时保留 --require-audio。该命令需要 ffprobe。</p>
+    <div class="code-block">
+<pre id="qa-command" tabindex="0"><code>python3 00-orchestration/andy-video-director/director.py qa \
+  --file ./output/video.mp4 --aspect 16:9 --require-audio</code></pre>
+<button class="small-button" type="button" hidden data-copy="qa-command">复制命令</button></div>
+    <p>在实际设备完整播放一次，核对字幕安全区、文字停留、音画、片尾和可公开授权。记录命令输出与复核结果，交接给下一位使用者。</p>
+    <p><a href="/andy-video-skill-site/prompts/#export">复制导出验收提示词</a></p>
+  </section>
+</article></main>
+
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div><a href="/andy-video-skill-site/" class="footer-brand">Andy Video Skill</a>
+      <p class="fine">AI 酋长 Andy 的视频工作台</p>
+      <div class="wechat-line">
+<span>微信 <strong class="wechat-id" id="footer-wechat">AIPMAndy</strong></span>
+<button class="small-button" type="button" hidden data-copy="footer-wechat">复制微信</button>
+</div>
+    </div>
+    <nav aria-label="项目与品牌链接">
+      <a href="https://metaver.vip/">个人官网</a><a href="https://www.a6no1.cn/">公司官网</a><a href="/andy-video-skill-site/pricing/">获取完整版</a>
+      <a href="/andy-video-skill-site/sources/">来源与许可</a>
+      <a href="/andy-video-skill-site/license.txt">商业许可</a>
+    </nav>
+  </div>
+  <div class="sr-only" id="copy-feedback" role="status"></div>
+</footer>
+</body>
+</html>

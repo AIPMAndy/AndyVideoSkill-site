@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1016">
+<title>《AI 救赎》｜从公开画面到可复现的 Manim 动画｜Andy Video Skill</title>
+<meta name="description" content="仓库公开了《AI 救赎》的导演版和社交版截帧。另有一套独立的注意力机制动画示例，可从单个场景开始复现。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://aipmandy.github.io/andy-video-skill-site/cases/manim/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Andy Video Skill">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://aipmandy.github.io/andy-video-skill-site/cases/manim/">
+<meta property="og:title" content="《AI 救赎》｜从公开画面到可复现的 Manim 动画｜Andy Video Skill">
+<meta property="og:description" content="仓库公开了《AI 救赎》的导演版和社交版截帧。另有一套独立的注意力机制动画示例，可从单个场景开始复现。">
+<meta property="og:image" content="https://aipmandy.github.io/andy-video-skill-site/assets/ai-redemption.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI 酋长 Andy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy"]},{"@type":"WebSite","@id":"https://aipmandy.github.io/andy-video-skill-site/#website","name":"Andy Video Skill","url":"https://aipmandy.github.io/andy-video-skill-site/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"SoftwareSourceCode","@id":"https://aipmandy.github.io/andy-video-skill-site/#source-code","name":"Andy Video Skill","description":"AI 酋长 Andy 的视频工作台。用真实案例、可复现教程、提示词和 13 个视频 Skill，规划、制作并验收你的第一条视频。","runtimePlatform":"Claude Code","author":{"@id":"https://metaver.vip/#person"}},{"@type":"TechArticle","@id":"https://aipmandy.github.io/andy-video-skill-site/cases/manim/#page","url":"https://aipmandy.github.io/andy-video-skill-site/cases/manim/","name":"《AI 救赎》｜从公开画面到可复现的 Manim 动画","description":"仓库公开了《AI 救赎》的导演版和社交版截帧。另有一套独立的注意力机制动画示例，可从单个场景开始复现。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/andy-video-skill-site/#website"},"about":{"@id":"https://aipmandy.github.io/andy-video-skill-site/#source-code"},"headline":"《AI 救赎》｜从公开画面到可复现的 Manim 动画","author":{"@id":"https://metaver.vip/#person"},"mainEntityOfPage":"https://aipmandy.github.io/andy-video-skill-site/cases/manim/","image":"https://aipmandy.github.io/andy-video-skill-site/assets/ai-redemption.png"}]}</script>
+<link rel="stylesheet" href="/andy-video-skill-site/assets/site.css">
+<script src="/andy-video-skill-site/assets/site.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/andy-video-skill-site/" class="wordmark"><span class="mark" aria-hidden="true"></span>Andy Video Skill</a>
+    <nav aria-label="主导航"><a href="/andy-video-skill-site/cases/" aria-current="page">案例</a><a href="/andy-video-skill-site/guide/">教程</a><a href="/andy-video-skill-site/prompts/">提示词</a><a href="/andy-video-skill-site/tools/">工具</a></nav>
+    <a href="/andy-video-skill-site/contact/" class="top-contact">联系 Andy</a>
+  </div>
+</header>
+<main id="main">
+<header class="page-intro shell"><p class="breadcrumb"><a href="/andy-video-skill-site/cases/">全部案例</a></p><p class="eyebrow">真实截帧</p><h1>《AI 救赎》</h1><p class="lede">从公开画面到可复现的 Manim 动画</p></header>
+<article class="shell reading">
+  <figure class="detail-image"><img class="" src="/andy-video-skill-site/assets/ai-redemption.png" width="1280" height="720" alt="《AI 救赎》导演版真实截帧，低光下的雕像特写和中文字幕" fetchpriority="high" decoding="async"><figcaption>《AI 救赎》导演版截帧 · Andy-Video-Skill 仓库</figcaption></figure>
+  <section class="proof"><h2>真实证据</h2><p>仓库 README 将两张图标为作品的发布截帧。本页提供这两张图及示例源码，完整视频的公开播放页尚未核实。注意力机制示例与《AI 救赎》截帧分别有出处。</p><ul class="source-links"><li><a href="/andy-video-skill-site/pricing/">作品截帧的仓库说明</a></li><li><a href="/andy-video-skill-site/pricing/">注意力机制示例与说明</a></li></ul></section>
+  <section><h2>准备材料</h2><p>已可运行的 Python 和 Manim 环境，以及仓库的注意力机制示例。将自己的题材换成一个能画出来的概念。</p></section>
+  <section><h2>复现步骤</h2><ol class="steps"><li><h3>先定图形关系</h3><p>写一句要讲懂的话。以注意力机制为例，先定 Query、Key、Value 的角色，给三者固定颜色。</p></li><li><h3>先渲染一个场景</h3><p>进入示例目录，用低清预览检查开场和文字停留时间。之后逐个检查四个场景。</p></li><li><h3>按目标画幅重新构图</h3><p>竖版在同一概念下重新放置标题、主体与字幕，避免直接把横版两侧裁掉。</p></li></ol><div class="code-block">
+<pre id="command-manim" tabindex="0"><code>cd 01-programmatic-animation/andy-manim-video/examples/attention_mechanism
+manim -ql attention_mechanism.py AttentionIntro</code></pre>
+<button class="small-button" type="button" hidden data-copy="command-manim">复制命令</button></div></section>
+  <section><h2>验收目标</h2><p>导出前逐段回看术语、字距和字幕安全区。输出路径以 Manim 实际输出为准。</p></section>
+  <figure class="detail-image"><img class="" src="/andy-video-skill-site/assets/ai-redemption-social.png" width="1280" height="720" alt="《AI 救赎》社交版真实截帧" loading="lazy" decoding="async"><figcaption>《AI 救赎》社交版截帧 · Andy-Video-Skill 仓库</figcaption></figure>
+  <div class="actions">
+    <a href="/andy-video-skill-site/prompts/#manim" class="button">取用对应提示词</a>
+    <a href="/andy-video-skill-site/tools/#andy-manim-video" class="button secondary">查看对应 Skill</a>
+  </div>
+</article></main>
+
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div><a href="/andy-video-skill-site/" class="footer-brand">Andy Video Skill</a>
+      <p class="fine">AI 酋长 Andy 的视频工作台</p>
+      <div class="wechat-line">
+<span>微信 <strong class="wechat-id" id="footer-wechat">AIPMAndy</strong></span>
+<button class="small-button" type="button" hidden data-copy="footer-wechat">复制微信</button>
+</div>
+    </div>
+    <nav aria-label="项目与品牌链接">
+      <a href="https://metaver.vip/">个人官网</a><a href="https://www.a6no1.cn/">公司官网</a><a href="/andy-video-skill-site/pricing/">获取完整版</a>
+      <a href="/andy-video-skill-site/sources/">来源与许可</a>
+      <a href="/andy-video-skill-site/license.txt">商业许可</a>
+    </nav>
+  </div>
+  <div class="sr-only" id="copy-feedback" role="status"></div>
+</footer>
+</body>
+</html>
