@@ -385,3 +385,11 @@ input::placeholder, textarea::placeholder { color: #5a6373; opacity: 1; }
   .brief-fields { grid-template-columns: minmax(0, 1fr); }
   .contact-slab { align-items: start; }
 }
+
+/* brand lockup + logo mark */
+.wordmark .wm-txt{display:flex;flex-direction:column;line-height:1.18}
+.wordmark .wm-txt small{font-size:.6rem;font-weight:600;color:#9db3cc;letter-spacing:.02em;white-space:nowrap}
+.mark{border-radius:.37rem;background:url("/assets/logo.svg") center/cover no-repeat;box-shadow:none}
+.mark::after{display:none}
+
+@media (max-width:560px){.wordmark .wm-txt small{font-size:.52rem}}
