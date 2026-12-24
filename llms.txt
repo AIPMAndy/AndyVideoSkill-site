@@ -1,0 +1,21 @@
+# AndyVideoSkill
+
+> 从原始素材和交付要求出发，按任务选择视频工作流、动效示例和可复现教程。模板和参考项目的许可请逐项查看来源页。
+
+## 页面索引
+
+- [AndyVideoSkill｜AI 视频工作台 · 287 个视频 Skill + 100 个动效镜头](https://aipmandy.github.io/AndyVideoSkill-site/) AI 酋长 Andy 的视频工作台。用真实案例、可复现教程、提示词和 287 个视频 Skill，规划、制作并验收你的第一条视频。
+- [Skill 库｜287 个视频 Skill · AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/library/) AndyVideoSkill Skill 库：287 个视频 Skill —— 13 个核心工作流、5 个爆款短视频格式、268 个 GitHub 全网爆火视频 Skill、100 个动效镜头，外加 691 个生态仓库索引。
+- [动效库｜100 个视频动效镜头 · AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/motion/) Andy 动效库：100 个代码驱动的视频动效镜头（标题、下三分之一、图表、转场、产品界面、片头、流程图、数字看板、语录、背景），8 套视觉风格，16:9 / 9:16，一条命令导出 MP4。
+- [价格｜AndyVideoSkill · 287 个视频 Skill + 100 个动效镜头](https://aipmandy.github.io/AndyVideoSkill-site/pricing/) 了解各版本的使用范围、交付和联系渠道。最新价格以页面展示为准。
+- [真实案例与证据｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/) 按真实截帧、代码和流程浏览 Andy 的视频项目，再复现一个镜头。
+- [《AI 救赎》｜从从成片画面到可复现的 Manim 动画｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/manim/) 仓库收录了《AI 救赎》的导演版和社交版截帧。另有一套独立的注意力机制动画示例，可从单个场景开始复现。
+- [宇宙级蒲公英｜p5.js 粒子动画｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/p5-particles/) 以可预览的生成式粒子草图为例，拆出构图、运动和录制三个可单独校对的环节。
+- [15 秒产品演示｜真实界面、一次操作、看得见的结果｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/product-launch/) Andy Video Director V0.4 把产品发布短片拆成可核对的三段证据，并输出分镜和交接说明。
+- [电影感混合制片｜为匹配剪辑留下可审计的镜头记录｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/cinematic-workflow/) Andy Video Director V0.5 用镜头级记录串联授权、视觉锚点、节奏和成本，适合有多种素材路径的品牌片或短蒙太奇。
+- [上手教程｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/guide/) 安装 Skill、跑一次导演路由、做首个镜头，再验收真实导出。
+- [把录屏剪成一条能看懂的短片｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/guide/recording/) 用时间码、真实操作和平台安全区交付一个录屏片段。
+- [视频提示词库｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/prompts/) 8 条原创视频提示词，包含产品演示、Manim、p5.js、React、录屏粗剪和发布验收。
+- [视频工具箱｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/tools/) 查找 287 个 Andy 视频 Skill，使用浏览器本地视频简报生成器。
+- [商务与项目咨询｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/contact/) 联系 AI 酋长 Andy：微信 AIPMAndy，以及个人官网、安迪星觉公司官网和 GitHub。
+- [来源、证据与许可｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/sources/) 核对项目、作品帧、制作流程、视频教程及阿磊参考站的来源。
