@@ -9,7 +9,7 @@
 - [动效库｜100 个视频动效镜头 · AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/motion/) Andy 动效库：100 个代码驱动的视频动效镜头（标题、下三分之一、图表、转场、产品界面、片头、流程图、数字看板、语录、背景），8 套视觉风格，16:9 / 9:16，一条命令导出 MP4。
 - [价格｜AndyVideoSkill · 287 个视频 Skill + 100 个动效镜头](https://aipmandy.github.io/AndyVideoSkill-site/pricing/) 了解各版本的使用范围、交付和联系渠道。最新价格以页面展示为准。
 - [真实案例与证据｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/) 按真实截帧、代码和流程浏览 Andy 的视频项目，再复现一个镜头。
-- [《AI 救赎》｜从从成片画面到可复现的 Manim 动画｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/manim/) 仓库收录了《AI 救赎》的导演版和社交版截帧。另有一套独立的注意力机制动画示例，可从单个场景开始复现。
+- [《AI 救赎》｜从成片画面到可复现的 Manim 动画｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/manim/) 仓库收录了《AI 救赎》的导演版和社交版截帧。另有一套独立的注意力机制动画示例，可从单个场景开始复现。
 - [宇宙级蒲公英｜p5.js 粒子动画｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/p5-particles/) 以可预览的生成式粒子草图为例，拆出构图、运动和录制三个可单独校对的环节。
 - [15 秒产品演示｜真实界面、一次操作、看得见的结果｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/product-launch/) Andy Video Director V0.4 把产品发布短片拆成可核对的三段证据，并输出分镜和交接说明。
 - [电影感混合制片｜为匹配剪辑留下可审计的镜头记录｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/cinematic-workflow/) Andy Video Director V0.5 用镜头级记录串联授权、视觉锚点、节奏和成本，适合有多种素材路径的品牌片或短蒙太奇。
