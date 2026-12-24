@@ -6,6 +6,8 @@
 
 - [AndyVideoSkill｜AI 视频工作台 · 287 个视频 Skill + 100 个动效镜头](https://aipmandy.github.io/AndyVideoSkill-site/) AI 酋长 Andy 的视频工作台。用真实案例、可复现教程、提示词和 287 个视频 Skill，规划、制作并验收你的第一条视频。
 - [Skill 库｜287 个视频 Skill · AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/library/) AndyVideoSkill 收录 287 项：13 个核心工作流、5 个短视频格式、来自 24 个 GitHub 仓库的 268 个热榜 Skill，以及 1 个动效库（含 100 个镜头）。另附 691 个生态仓库索引。
+- [andy-manim-video｜用 Manim 制作数学和原理动画](https://aipmandy.github.io/AndyVideoSkill-site/library/#andy-manim-video)
+- [andy-liquid｜用 Three.js 和 React 制作液态金属视觉效果](https://aipmandy.github.io/AndyVideoSkill-site/library/#andy-liquid)
 - [动效库｜100 个视频动效镜头 · AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/motion/) Andy 动效库：100 个代码驱动的视频动效镜头（标题、下三分之一、图表、转场、产品界面、片头、流程图、数字看板、语录、背景），8 套视觉风格，16:9 / 9:16，一条命令导出 MP4。
 - [价格｜AndyVideoSkill · 287 个视频 Skill + 100 个动效镜头](https://aipmandy.github.io/AndyVideoSkill-site/pricing/) 了解各版本的使用范围、交付和联系渠道。最新价格以页面展示为准。
 - [真实案例与证据｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/) 按真实截帧、代码和流程浏览 Andy 的视频项目，再复现一个镜头。
