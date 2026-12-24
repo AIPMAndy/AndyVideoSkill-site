@@ -5,7 +5,7 @@
 ## 页面索引
 
 - [AndyVideoSkill｜AI 视频工作台 · 287 个视频 Skill + 100 个动效镜头](https://aipmandy.github.io/AndyVideoSkill-site/) AI 酋长 Andy 的视频工作台。用真实案例、可复现教程、提示词和 287 个视频 Skill，规划、制作并验收你的第一条视频。
-- [Skill 库｜287 个视频 Skill · AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/library/) AndyVideoSkill Skill 库：287 个视频 Skill —— 13 个核心工作流、5 个爆款短视频格式、268 个 GitHub 全网爆火视频 Skill、100 个动效镜头，外加 691 个生态仓库索引。
+- [Skill 库｜287 个视频 Skill · AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/library/) AndyVideoSkill 收录 287 项：13 个核心工作流、5 个短视频格式、来自 24 个 GitHub 仓库的 268 个热榜 Skill，以及 1 个动效库（含 100 个镜头）。另附 691 个生态仓库索引。
 - [动效库｜100 个视频动效镜头 · AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/motion/) Andy 动效库：100 个代码驱动的视频动效镜头（标题、下三分之一、图表、转场、产品界面、片头、流程图、数字看板、语录、背景），8 套视觉风格，16:9 / 9:16，一条命令导出 MP4。
 - [价格｜AndyVideoSkill · 287 个视频 Skill + 100 个动效镜头](https://aipmandy.github.io/AndyVideoSkill-site/pricing/) 了解各版本的使用范围、交付和联系渠道。最新价格以页面展示为准。
 - [真实案例与证据｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/cases/) 按真实截帧、代码和流程浏览 Andy 的视频项目，再复现一个镜头。
@@ -16,6 +16,6 @@
 - [上手教程｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/guide/) 安装 Skill、跑一次导演路由、做首个镜头，再验收真实导出。
 - [把录屏剪成一条能看懂的短片｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/guide/recording/) 用时间码、真实操作和平台安全区交付一个录屏片段。
 - [视频提示词库｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/prompts/) 8 条原创视频提示词，包含产品演示、Manim、p5.js、React、录屏粗剪和发布验收。
-- [视频工具箱｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/tools/) 查找 287 个 Andy 视频 Skill，使用浏览器本地视频简报生成器。
+- [视频工具箱｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/tools/) 按用途和技术栈筛选 13 个核心工作流，在浏览器本地生成视频简报。
 - [商务与项目咨询｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/contact/) 联系 AI 酋长 Andy：微信 AIPMAndy，以及个人官网、安迪星觉公司官网和 GitHub。
 - [来源、证据与许可｜AndyVideoSkill](https://aipmandy.github.io/AndyVideoSkill-site/sources/) 核对项目、作品帧、制作流程、视频教程及阿磊参考站的来源。
