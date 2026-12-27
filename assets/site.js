@@ -74,7 +74,7 @@ for (const button of document.querySelectorAll("[data-copy]")) {
   button.addEventListener("click", async () => {
     let copied = false;
     try {
-      copied = await copyToClipboard(target);
+      copied = await copyToClipboard(target);if (copied) document.dispatchEvent(new Event("aw:copy"));
     } catch {
       selectText(target);
     }
